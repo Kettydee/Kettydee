@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/khirabdi-tanaya-cse"><img src="assets/contact-linkedin.svg" width="145" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:khirabdi.tanaya01@gmail.com"><img src="assets/contact-email.svg" width="145" alt="Email"></a>
+</p>
+
+<p align="center">
   <a href="#projects">Explore projects</a> ·
   <a href="#toolkit">See my toolkit</a> ·
   <a href="https://smartbinindia.vercel.app">Open SmartBin India ↗</a>
