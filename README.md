@@ -9,9 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="#projects">Explore projects</a> ·
-  <a href="#toolkit">See my toolkit</a> ·
-  <a href="https://smartbinindia.vercel.app">Open SmartBin India ↗</a>
+  <a href="#projects"><img src="assets/nav-projects.svg" width="160" alt="Explore projects"></a>
+  &nbsp;
+  <a href="#toolkit"><img src="assets/nav-toolkit.svg" width="160" alt="See my toolkit"></a>
+  &nbsp;
+  <a href="https://smartbinindia.vercel.app"><img src="assets/nav-smartbin.svg" width="160" alt="Open SmartBin India"></a>
 </p>
 
 I’m Khirabdi Tanaya. I work in **AI/ML and web development**, with projects that bring computer vision and web interfaces into everyday settings, from assistive navigation to municipal waste management.
