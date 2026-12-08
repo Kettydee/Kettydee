@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="assets/sakura-header.svg" width="100%" alt="Khirabdi Tanaya · AI/ML and web development · @Kettydee"><br>
-  <a href="https://www.linkedin.com/in/khirabdi-tanaya-cse"><img src="assets/sakura-linkedin.svg" width="24.5%" alt="LinkedIn"></a><a href="mailto:khirabdi.tanaya01@gmail.com"><img src="assets/sakura-email.svg" width="18.5%" alt="Email"></a><img src="assets/sakura-footer.svg" width="57%" alt="">
+  <img align="top" src="assets/sakura-header.svg" width="100%" alt="Khirabdi Tanaya · AI/ML and web development · @Kettydee"><br>
+  <a href="https://www.linkedin.com/in/khirabdi-tanaya-cse"><img align="top" src="assets/sakura-linkedin.svg" width="24.5%" alt="LinkedIn"></a><a href="mailto:khirabdi.tanaya01@gmail.com"><img align="top" src="assets/sakura-email.svg" width="18.5%" alt="Email"></a><img align="top" src="assets/sakura-footer.svg" width="57%" alt="">
 </p>
 
 <p align="center">
